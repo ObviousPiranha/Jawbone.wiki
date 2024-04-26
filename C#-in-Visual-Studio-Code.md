@@ -32,3 +32,17 @@ If everything prior to this was configured correctly, this prompt _should_ appea
 If it does not appear, summon the command palette (press `F1` or `CTRL` + `SHIFT` + `P`). Search for ".NET: Generate Assets for Build and Debug" and run it. If this command is missing, the C# extension may not be properly installed. If the command shows up but fails when run, audit environment variables and restart the IDE.
 
 Successful generation of assets will result in the folder `.vscode` being created. Once that exists, press `F5` to build and run the project. The string `Hello, World!` will appear in the "Debug Console" at the bottom.
+
+### Folders and Workspaces
+
+Only a single C# project folder can be open/active at a time. When using File → Open Folder, always target the project root (which contains the `.csproj` file). Opening a folder that contains multiple projects will essentially break autocomplete, debugging, etc.
+
+Working with multiple projects simultaneously requires workspaces. Select File → Open Folder for the first project. From there, select File → Add Folder to Workspace. When there are two or more folders open in a workspace, the project selector becomes available on the right side of the left half of the status bar at the bottom.
+
+![Screenshot from 2024-04-25 20-46-54](https://github.com/ObviousPiranha/Jawbone/assets/290188/f2d36818-2a1d-4daf-9018-5501bba3db76)
+
+Click it to show a dropdown of available projects.
+
+![Screenshot from 2024-04-25 20-48-22](https://github.com/ObviousPiranha/Jawbone/assets/290188/5c636309-3fed-4ff7-b759-d013db3dfaa4)
+
+Select File → Save Workspace As to save the workspace. Select File → Open Workspace from File to load the workspace again.
